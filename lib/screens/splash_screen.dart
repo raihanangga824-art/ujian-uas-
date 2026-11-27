@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ujian_uts_azis/screens/services/auth_service.dart';
+import 'package:ujian_uts_azis/services/auth_service.dart';
 
 import '../routes/app_routing.dart';
 

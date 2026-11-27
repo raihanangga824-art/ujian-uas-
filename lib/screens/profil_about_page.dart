@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:ujian_uts_azis/screens/services/auth_service.dart';
+import 'package:ujian_uts_azis/services/auth_service.dart';
 
 import '../constants/api_constants.dart';
 import '../models/user_model.dart';
@@ -350,59 +350,76 @@ class _ProfileAboutPageState extends State<ProfileAboutPage> {
 
                         // ---------- IDENTITAS SISWA ----------
                         Container(
-                          decoration: BoxDecoration(
-                            color: const Color(0xFF17141B).withOpacity(0.92),
-                            borderRadius: BorderRadius.circular(24),
-                            border: Border.all(
-                              color: Colors.white.withOpacity(0.10),
-                            ),
-                          ),
-                          child: Column(
-                            children: [
-                              _InfoTile(
-                                icon: Icons.info_outline_rounded,
-                                title: 'Tentang Aplikasi',
-                                subtitle: 'Dragon Ball Deck v1.0',
-                              ),
-                              Divider(
-                                height: 1,
-                                color: Colors.white.withOpacity(0.08),
-                              ),
-                              const _InfoTile(
-                                icon: Icons.badge_outlined,
-                                title: 'Nama',
-                                subtitle: namaSiswa,
-                              ),
-                              Divider(
-                                height: 1,
-                                color: Colors.white.withOpacity(0.08),
-                              ),
-                              const _InfoTile(
-                                icon: Icons.class_outlined,
-                                title: 'Kelas',
-                                subtitle: kelasSiswa,
-                              ),
-                              Divider(
-                                height: 1,
-                                color: Colors.white.withOpacity(0.08),
-                              ),
-                              const _InfoTile(
-                                icon: Icons.numbers_rounded,
-                                title: 'No. Absen',
-                                subtitle: noAbsen,
-                              ),
-                              Divider(
-                                height: 1,
-                                color: Colors.white.withOpacity(0.08),
-                              ),
-                              _InfoTile(
-                                icon: Icons.link_rounded,
-                                title: 'URL Public API',
-                                subtitle: ApiConstant.charactersUrl,
-                              ),
-                            ],
-                          ),
-                        ),
+  decoration: BoxDecoration(
+    color: const Color(0xFF17141B).withOpacity(0.92),
+    borderRadius: BorderRadius.circular(24),
+    border: Border.all(
+      color: Colors.white.withOpacity(0.10),
+    ),
+  ),
+  child: Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Padding(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 10),
+        child: Text(
+          'Pembuat Aplikasi',
+          style: TextStyle(
+            color: const Color(0xFFE5B8C8),
+            fontSize: 13.5,
+            fontWeight: FontWeight.w700,
+            letterSpacing: 0.3,
+          ),
+        ),
+      ),
+      Divider(
+        height: 1,
+        color: Colors.white.withOpacity(0.08),
+      ),
+      _InfoTile(
+        icon: Icons.info_outline_rounded,
+        title: 'Tentang Aplikasi',
+        subtitle: 'Dragon Ball Deck v1.0',
+      ),
+      Divider(
+        height: 1,
+        color: Colors.white.withOpacity(0.08),
+      ),
+      const _InfoTile(
+        icon: Icons.badge_outlined,
+        title: 'Nama',
+        subtitle: namaSiswa,
+      ),
+      Divider(
+        height: 1,
+        color: Colors.white.withOpacity(0.08),
+      ),
+      const _InfoTile(
+        icon: Icons.class_outlined,
+        title: 'Kelas',
+        subtitle: kelasSiswa,
+      ),
+      Divider(
+        height: 1,
+        color: Colors.white.withOpacity(0.08),
+      ),
+      const _InfoTile(
+        icon: Icons.numbers_rounded,
+        title: 'No. Absen',
+        subtitle: noAbsen,
+      ),
+      Divider(
+        height: 1,
+        color: Colors.white.withOpacity(0.08),
+      ),
+      _InfoTile(
+        icon: Icons.link_rounded,
+        title: 'URL Public API',
+        subtitle: ApiConstant.charactersUrl,
+      ),
+    ],
+  ),
+),
                         const SizedBox(height: 20),
 
                         SizedBox(

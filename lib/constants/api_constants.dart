@@ -8,7 +8,7 @@ class ApiConstant {
   // Chrome (web)      -> 127.0.0.1
   // HP fisik          -> ganti dengan IP laptop, mis. http://192.168.1.10:8000/api
   static String get baseUrlLaravel =>
-      kIsWeb ? 'http://10.10.9.139:8000/api' : 'http://localhost:8000/api';
+      kIsWeb ? 'http://10.10.10.77:8000/api' : 'http://10.10.10.77:8000/api';
 
   static const String publicApiUrl = 'https://dragonball-api.com/api';
 

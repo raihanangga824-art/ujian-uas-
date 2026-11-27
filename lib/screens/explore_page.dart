@@ -1,7 +1,7 @@
 
 import 'package:flutter/material.dart';
 
-import 'package:ujian_uts_azis/screens/services/public_api_service.dart';
+import 'package:ujian_uts_azis/services/public_api_service.dart';
 
 import '../models/character_model.dart';
 import '../routes/app_routing.dart';

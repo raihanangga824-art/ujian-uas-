@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/character_model.dart';
 import '../routes/app_routing.dart';
-import 'network_image_box.dart';
+import '../screens/network_image_box.dart';
 
 class ExploreDetailPage extends StatelessWidget {
   final CharacterModel character;

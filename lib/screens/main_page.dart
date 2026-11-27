@@ -1,7 +1,7 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
+import 'package:ujian_uts_azis/screens/collection_page.dart';
 import 'package:ujian_uts_azis/screens/profil_about_page.dart';
-import 'collection_page.dart';
 import 'explore_page.dart';
 
 /// Halaman utama dengan Glass BottomNavigationBar transparan + animasi transisi smooth

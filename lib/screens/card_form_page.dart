@@ -4,7 +4,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
-import 'package:ujian_uts_azis/screens/services/crud_services.dart';
+import 'package:ujian_uts_azis/services/crud_services.dart';
 
 import '../models/faction_model.dart';
 import '../routes/app_routing.dart';

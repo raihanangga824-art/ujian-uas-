@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:ujian_uts_azis/screens/services/crud_services.dart';
+import 'package:ujian_uts_azis/services/crud_services.dart';
 
 import '../models/character_card_model.dart';
 import '../models/faction_model.dart';
 import '../routes/app_routing.dart';
-import 'network_image_box.dart';
+import '../screens/network_image_box.dart';
 
 /// CollectionPage : 2 tab
 ///  - Tab "Faksi" -> CRUD Tabel 1 (factions)

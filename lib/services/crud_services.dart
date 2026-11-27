@@ -5,7 +5,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:ujian_uts_azis/constants/api_constants.dart';
 import 'package:ujian_uts_azis/models/character_card_model.dart';
 import 'package:ujian_uts_azis/models/faction_model.dart';
-import 'auth_service.dart';
+import 'package:ujian_uts_azis/services/auth_service.dart';
 
 /// CRUD untuk Tabel 1 (factions) dan Tabel 2 (character_cards)
 class CrudService {
